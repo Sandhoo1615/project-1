@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Accident Alert Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/paho-mqtt/mqttws31.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>🚗 Smart Accident Alert System</h2>
+        <div id="espStatus" class="status disconnected">● Disconnected</div>
+    </header>
+
+    <section class="card">
+        <div class="item"><span>Vehicle</span><b id="vehicleId">---</b></div>
+        <div class="item"><span>Severity</span><b id="severity">---</b></div>
+        <div class="item"><span>Latitude</span><b id="lat">---</b></div>
+        <div class="item"><span>Longitude</span><b id="lon">---</b></div>
+    </section>
+
+    <div id="map"></div>
+
+    <script src="script.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap" async defer></script>
+
+</body>
+
+</html>
